@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nyx - Pusat Top Up Pribadi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        body { background-color: #0b0e14; color: #e2e8f0; font-family: 'Inter', sans-serif; }
+        .glass-card { background: rgba(30, 41, 59, 0.7); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .nyx-gradient { background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%); }
+        .product-card:hover { border-color: #a855f7; transform: translateY(-5px); transition: all 0.3s ease; }
+    </style>
+</head>
+<body class="pb-20">
+
+    <nav class="sticky top-0 z-50 glass-card p-4 mb-8">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-black tracking-widest text-transparent bg-clip-text nyx-gradient">NYX</h1>
+            <div class="flex space-x-4">
+                <button class="text-sm font-medium hover:text-purple-400"><i class="fas fa-history mr-1"></i> Pesanan</button>
+                <button class="bg-purple-600 px-4 py-1 rounded-full text-sm font-bold hover:bg-purple-700 transition">Login</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container mx-auto px-4">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold mb-2 text-white">Layanan Eksklusif Nyx</h2>
+            <p class="text-gray-400 text-sm italic">"Kecepatan cahaya dalam setiap transaksi."</p>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-12">
+            <div class="glass-card product-card p-4 rounded-2xl text-center cursor-pointer">
+                <div class="w-16 h-16 bg-purple-900/50 mx-auto rounded-full flex items-center justify-center mb-3">
+                    <i class="fas fa-gamepad text-2xl text-purple-400"></i>
+                </div>
+                <h3 class="font-bold text-sm">Mobile Legends</h3>
+                <p class="text-xs text-gray-500 mt-1">Proses Instan</p>
+            </div>
+
+            <div class="glass-card product-card p-4 rounded-2xl text-center cursor-pointer">
+                <div class="w-16 h-16 bg-blue-900/50 mx-auto rounded-full flex items-center justify-center mb-3">
+                    <i class="fas fa-fire text-2xl text-blue-400"></i>
+                </div>
+                <h3 class="font-bold text-sm">Free Fire</h3>
+                <p class="text-xs text-gray-500 mt-1">Harga Member</p>
+            </div>
+
+            <div class="glass-card product-card p-4 rounded-2xl text-center cursor-pointer">
+                <div class="w-16 h-16 bg-green-900/50 mx-auto rounded-full flex items-center justify-center mb-3">
+                    <i class="fas fa-star text-2xl text-green-400"></i>
+                </div>
+                <h3 class="font-bold text-sm">Genshin Impact</h3>
+                <p class="text-xs text-gray-500 mt-1">Legal & Aman</p>
+            </div>
+
+            <div class="glass-card product-card p-4 rounded-2xl text-center cursor-pointer">
+                <div class="w-16 h-16 bg-red-900/50 mx-auto rounded-full flex items-center justify-center mb-3">
+                    <i class="fas fa-crosshairs text-2xl text-red-400"></i>
+                </div>
+                <h3 class="font-bold text-sm">Valorant</h3>
+                <p class="text-xs text-gray-500 mt-1">Point Instan</p>
+            </div>
+        </div>
+
+        <div class="max-w-2xl mx-auto">
+            <div class="glass-card rounded-3xl p-6 shadow-2xl">
+                <h4 class="text-lg font-bold mb-6 flex items-center">
+                    <span class="w-8 h-8 nyx-gradient rounded-full flex items-center justify-center mr-3 text-xs">1</span>
+                    Lengkapi Data Akun
+                </h4>
+                <div class="grid grid-cols-2 gap-4 mb-8">
+                    <input type="text" placeholder="User ID" class="bg-gray-800 border border-gray-700 rounded-xl px-4 py-3 focus:outline-none focus:border-purple-500 transition">
+                    <input type="text" placeholder="Zone ID / Server" class="bg-gray-800 border border-gray-700 rounded-xl px-4 py-3 focus:outline-none focus:border-purple-500 transition">
+                </div>
+
+                <h4 class="text-lg font-bold mb-6 flex items-center">
+                    <span class="w-8 h-8 nyx-gradient rounded-full flex items-center justify-center mr-3 text-xs">2</span>
+                    Pilih Nominal
+                </h4>
+                <div class="grid grid-cols-2 gap-3 mb-8">
+                    <div class="border border-gray-700 p-3 rounded-xl hover:bg-gray-800 transition cursor-pointer flex justify-between items-center group">
+                        <span class="text-sm">86 Diamonds</span>
+                        <span class="text-xs font-bold text-purple-400">Rp 21.000</span>
+                    </div>
+                    <div class="border border-gray-700 p-3 rounded-xl hover:bg-gray-800 transition cursor-pointer flex justify-between items-center group">
+                        <span class="text-sm">172 Diamonds</span>
+                        <span class="text-xs font-bold text-purple-400">Rp 42.000</span>
+                    </div>
+                </div>
+
+                <button class="w-full nyx-gradient py-4 rounded-2xl font-black text-white shadow-lg hover:shadow-purple-500/20 active:scale-95 transition-all">
+                    BELI SEKARANG
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <footer class="mt-20 text-center text-gray-600 text-xs">
+        <p>© 2026 NYX Store. Powered by personal passion.</p>
+    </footer>
+
+</body>
+</html>
